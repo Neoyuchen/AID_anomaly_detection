@@ -1,0 +1,19 @@
+2025-11-13 19:04:15,007 - INFO - ========== Configuration ==========
+2025-11-13 19:04:15,008 - INFO - data_path: ['datasets/simglucose/Simulation_OpenAPS_training_normal_scenario1']
+2025-11-13 19:04:15,008 - INFO - model_path: logs/train/RNN_20251113_1855/model.pt
+2025-11-13 19:04:15,008 - INFO - mode: train
+2025-11-13 19:04:15,008 - INFO - testbed: simglucose
+2025-11-13 19:04:15,009 - INFO - method: RNN
+2025-11-13 19:04:15,009 - INFO - log_dir: logs/
+2025-11-13 19:04:15,009 - INFO - log_tag: 20251113_1904
+2025-11-13 19:04:15,009 - INFO - tolerance_window: 48
+2025-11-13 19:04:15,009 - INFO - batch_size: 64
+2025-11-13 19:04:15,009 - INFO - bg_target: 140
+2025-11-13 19:04:15,010 - INFO - window_size: 150
+2025-11-13 19:04:15,010 - INFO - stride: 6
+2025-11-13 19:04:15,011 - INFO - ===================================
+2025-11-13 19:04:15,011 - INFO - Starting anomaly detection pipeline...
+2025-11-13 19:04:15,012 - INFO - Reading data from: ['datasets/simglucose/Simulation_OpenAPS_training_normal_scenario1']
+2025-11-13 19:04:56,266 - INFO - Train dataset contains 51420 samples.
+2025-11-13 19:04:56,279 - INFO - Time series values are 64-bits; casting model to float64.
+2025-11-13 19:05:15,748 - INFO - Model saved to logs/train\RNN_20251113_1904\model.pt

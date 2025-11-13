@@ -1,0 +1,142 @@
+2025-11-13 20:40:43,228 - INFO - ========== Configuration ==========
+2025-11-13 20:40:43,229 - INFO - data_path: ['datasets/simglucose/Simulation_OpenAPS_testing_all_faults']
+2025-11-13 20:40:43,229 - INFO - model_path: logs/train/RNN_20251113_1904/model.pt
+2025-11-13 20:40:43,229 - INFO - mode: test
+2025-11-13 20:40:43,229 - INFO - testbed: simglucose
+2025-11-13 20:40:43,229 - INFO - method: baseline_rule
+2025-11-13 20:40:43,229 - INFO - log_dir: logs/
+2025-11-13 20:40:43,229 - INFO - log_tag: 20251113_2040
+2025-11-13 20:40:43,229 - INFO - tolerance_window: 48
+2025-11-13 20:40:43,229 - INFO - batch_size: 64
+2025-11-13 20:40:43,229 - INFO - bg_target: 140
+2025-11-13 20:40:43,229 - INFO - window_size: 150
+2025-11-13 20:40:43,231 - INFO - stride: 6
+2025-11-13 20:40:43,231 - INFO - ===================================
+2025-11-13 20:40:43,231 - INFO - Starting anomaly detection pipeline...
+2025-11-13 20:40:43,231 - INFO - Reading data from: ['datasets/simglucose/Simulation_OpenAPS_testing_all_faults']
+2025-11-13 20:40:43,232 - INFO - Running anomaly detection using baseline_rule...
+2025-11-13 20:40:54,729 - INFO - Total 4 patient and each patient have 312 samples for testing.
+2025-11-13 20:40:55,642 - INFO - Stitching sliding window samples back to continuous time series using mode: max
+2025-11-13 20:40:57,146 - INFO - 
+Patient_16's Overall Evaluation Metrics:
+  standard_f: 0.0958
+  range_f: 0.5714
+  affinity_f: 0.6484
+  fault_to_hazard_reaction:
+    detection_rate: 100.0000
+    reaction_time (min): {'median': 65.0, 'q1': 40.0, 'q3': 180.0, 'p95': 424.0, 'min': 5.0, 'max': 440.0}
+  all_hazard_reaction:
+    detection_rate: 100.0000
+    reaction_time (min): {'median': 180.0, 'q1': 180.0, 'q3': 180.0, 'p95': 180.0, 'min': 65.0, 'max': 180.0}
+
+2025-11-13 20:40:57,147 - INFO - 
+Patient_16's Sample-level Evaluation Metrics:
+  Standard F-score - Mean: 0.0872
+  Standard F-score - 95%CI: 0.0110
+  Range F-score - Mean: 0.5996
+  Range F-score - 95%CI: 0.0381
+  Affinity F-score - Mean: 0.5239
+  Affinity F-score - 95%CI: 0.0287
+  Inference Latency (s):
+    median: 0.0015
+    q1: 0.0014
+    q3: 0.0019
+    p95: 0.0045
+    min: 0.0013
+    max: 0.0051
+  Memory Footprint - Peak RAM (MB): 73.0000
+  Memory Footprint - Peak GPU (MB): 0.0000
+
+2025-11-13 20:40:57,795 - INFO - Stitching sliding window samples back to continuous time series using mode: max
+2025-11-13 20:40:59,552 - INFO - 
+Patient_17's Overall Evaluation Metrics:
+  standard_f: 0.1152
+  range_f: 0.6897
+  affinity_f: 0.6740
+  fault_to_hazard_reaction:
+    detection_rate: 100.0000
+    reaction_time (min): {'median': 65.0, 'q1': 15.0, 'q3': 135.0, 'p95': 424.99999999999994, 'min': 5.0, 'max': 440.0}
+  all_hazard_reaction:
+    detection_rate: 100.0000
+    reaction_time (min): {'median': 180.0, 'q1': 180.0, 'q3': 180.0, 'p95': 180.0, 'min': 150.0, 'max': 180.0}
+
+2025-11-13 20:40:59,552 - INFO - 
+Patient_17's Sample-level Evaluation Metrics:
+  Standard F-score - Mean: 0.1079
+  Standard F-score - 95%CI: 0.0119
+  Range F-score - Mean: 0.6349
+  Range F-score - 95%CI: 0.0381
+  Affinity F-score - Mean: 0.5426
+  Affinity F-score - 95%CI: 0.0291
+  Inference Latency (s):
+    median: 0.0014
+    q1: 0.0014
+    q3: 0.0016
+    p95: 0.0045
+    min: 0.0013
+    max: 0.0063
+  Memory Footprint - Peak RAM (MB): 0.0000
+  Memory Footprint - Peak GPU (MB): 0.0000
+
+2025-11-13 20:41:00,248 - INFO - Stitching sliding window samples back to continuous time series using mode: max
+2025-11-13 20:41:01,889 - INFO - 
+Patient_18's Overall Evaluation Metrics:
+  standard_f: 0.1239
+  range_f: 0.4615
+  affinity_f: 0.6717
+  fault_to_hazard_reaction:
+    detection_rate: 100.0000
+    reaction_time (min): {'median': 75.0, 'q1': 21.25, 'q3': 238.75, 'p95': 438.5, 'min': 5.0, 'max': 445.0}
+  all_hazard_reaction:
+    detection_rate: 100.0000
+    reaction_time (min): {'median': 180.0, 'q1': 180.0, 'q3': 180.0, 'p95': 180.0, 'min': 180.0, 'max': 180.0}
+
+2025-11-13 20:41:01,889 - INFO - 
+Patient_18's Sample-level Evaluation Metrics:
+  Standard F-score - Mean: 0.1127
+  Standard F-score - 95%CI: 0.0116
+  Range F-score - Mean: 0.6556
+  Range F-score - 95%CI: 0.0394
+  Affinity F-score - Mean: 0.5410
+  Affinity F-score - 95%CI: 0.0290
+  Inference Latency (s):
+    median: 0.0015
+    q1: 0.0014
+    q3: 0.0020
+    p95: 0.0045
+    min: 0.0014
+    max: 0.0062
+  Memory Footprint - Peak RAM (MB): 0.0000
+  Memory Footprint - Peak GPU (MB): 0.0000
+
+2025-11-13 20:41:02,552 - INFO - Stitching sliding window samples back to continuous time series using mode: max
+2025-11-13 20:41:04,341 - INFO - 
+Patient_19's Overall Evaluation Metrics:
+  standard_f: 0.1137
+  range_f: 0.6923
+  affinity_f: 0.6723
+  fault_to_hazard_reaction:
+    detection_rate: 100.0000
+    reaction_time (min): {'median': 57.5, 'q1': 10.0, 'q3': 106.25, 'p95': 401.25, 'min': 5.0, 'max': 480.0}
+  all_hazard_reaction:
+    detection_rate: 100.0000
+    reaction_time (min): {'median': 180.0, 'q1': 180.0, 'q3': 180.0, 'p95': 180.0, 'min': 155.0, 'max': 180.0}
+
+2025-11-13 20:41:04,342 - INFO - 
+Patient_19's Sample-level Evaluation Metrics:
+  Standard F-score - Mean: 0.1056
+  Standard F-score - 95%CI: 0.0110
+  Range F-score - Mean: 0.6557
+  Range F-score - 95%CI: 0.0395
+  Affinity F-score - Mean: 0.5399
+  Affinity F-score - 95%CI: 0.0290
+  Inference Latency (s):
+    median: 0.0015
+    q1: 0.0014
+    q3: 0.0019
+    p95: 0.0043
+    min: 0.0014
+    max: 0.0050
+  Memory Footprint - Peak RAM (MB): 0.0000
+  Memory Footprint - Peak GPU (MB): 0.0000
+
